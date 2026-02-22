@@ -1,0 +1,70 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "company-analyzer"
+version = "0.1.0"
+description = "A Python library for analyzing publicly traded companies using SEC EDGAR data"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Company Analyzer Contributors"}
+]
+keywords = ["finance", "stocks", "sec", "edgar", "financial-analysis", "investing"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+
+[project.urls]
+Homepage = "https://github.com/ztimpe/company-analyzer"
+Repository = "https://github.com/ztimpe/company-analyzer"
+Issues = "https://github.com/ztimpe/company-analyzer/issues"
+Documentation = "https://github.com/ztimpe/company-analyzer#readme"
+
+dependencies = [
+    "edgartools>=2.0.0",
+    "polars>=0.20.0",
+    "duckdb>=0.10.0",
+    "python-dateutil>=2.8.0",
+    "yfinance>=0.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "hypothesis>=6.0.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+    "ipython>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["company_analyzer*"]
+
+[tool.black]
+line-length = 100
+target-version = ['py39']
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+select = ["E", "F", "I", "N", "W"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
