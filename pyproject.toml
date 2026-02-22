@@ -27,12 +27,6 @@ classifiers = [
     "Topic :: Office/Business :: Financial :: Investment",
 ]
 
-[project.urls]
-Homepage = "https://github.com/ztimpe/company-analyzer"
-Repository = "https://github.com/ztimpe/company-analyzer"
-Issues = "https://github.com/ztimpe/company-analyzer/issues"
-Documentation = "https://github.com/ztimpe/company-analyzer#readme"
-
 dependencies = [
     "edgartools>=2.0.0",
     "polars>=0.20.0",
@@ -40,6 +34,12 @@ dependencies = [
     "python-dateutil>=2.8.0",
     "yfinance>=0.2.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/ztimpe/company-analyzer"
+Repository = "https://github.com/ztimpe/company-analyzer"
+Issues = "https://github.com/ztimpe/company-analyzer/issues"
+Documentation = "https://github.com/ztimpe/company-analyzer#readme"
 
 [project.optional-dependencies]
 dev = [

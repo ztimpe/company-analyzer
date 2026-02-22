@@ -6,7 +6,7 @@ load_dotenv()
 from edgar import Company
 
 # Get Apple company
-company = Company("AAPL")
+company = Company("ICFI")
 
 print("=== Company Object Attributes ===")
 print(dir(company))
